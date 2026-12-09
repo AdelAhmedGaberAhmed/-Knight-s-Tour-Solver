@@ -93,7 +93,4 @@ KnightTour/
 Out of all starting squares that can have a tour on sizes 1 to 50, the program solves
 **32,286 of 32,500 (99.3%)**. On the standard 8 × 8 board it solves **all 64**.
 
-## Documentation
 
-For the program flow, class reference and design decisions, see
-[DOCUMENTATION.md](DOCUMENTATION.md).
